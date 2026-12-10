@@ -54,7 +54,7 @@ Excel_Report_Automation/
 Clone the repository:
 
 ```bash
-git clone https://github.com/zaidB04/python-internship-BB7-2026.git
+git clone https://github.com/zaidB04/Excel-Report-Automation.git
 ```
 
 Open the project folder:
